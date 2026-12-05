@@ -12,7 +12,7 @@ function Home({ addToCart }) {
         const fetchProducts = async () => {
             try {
                 const response = await axios.get(
-                    'http://localhost:5000/api/products'
+                    'https://shopsyworld.onrender.com/api/products'
                 );
 
                 setProducts(response.data.product);
@@ -37,7 +37,7 @@ function Home({ addToCart }) {
         const token = localStorage.getItem('token');
 
         await axios.delete(
-            `http://localhost:5000/api/products/${id}`,
+            `https://shopsyworld.onrender.com${id}`,
             {
                 headers: {
                     Authorization: `Bearer ${token}`
