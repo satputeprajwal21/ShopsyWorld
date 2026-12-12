@@ -14,7 +14,10 @@ const cors = require('cors');
 const app = express();
 
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://shopsy-world-e.vercel.app']
+    origin: ['http://localhost:5173',
+        'https://shopsy-world-e.vercel.app',
+        'https://shopsy-world-bpq6egvxm-prajwal-4011.vercel.app'
+    ]
 }));
 
 app.use(express.json());
