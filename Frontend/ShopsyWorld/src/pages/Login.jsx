@@ -24,7 +24,7 @@ function Login({ setIsLoggedIn}) {
 
         try {
             const response = await axios.post(
-                'https://shopsyworld.onrender.com',
+                'https://shopsyworld.onrender.com/api/login',
                 formData
             );
 

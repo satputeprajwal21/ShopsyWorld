@@ -24,7 +24,7 @@ function Register() {
 
         try {
             const response = await axios.post(
-                'https://shopsyworld.onrender.com',
+                'https://shopsyworld.onrender.com/api/register',
                 formData
             );
             setMessage(response.data.message);
